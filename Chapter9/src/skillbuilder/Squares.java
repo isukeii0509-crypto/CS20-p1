@@ -14,7 +14,3 @@ public class Squares {
     }
     // Jack Nguyen
 }
-
-
-
-    
